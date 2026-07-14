@@ -1,5 +1,4 @@
 # Basic-Network-Scanning-with-Nmap
-# Basic Network Scanning with Nmap
 
 ## Objective
 The objective of this project is to perform a basic network scan using Nmap to identify open ports and running services on a target machine.
